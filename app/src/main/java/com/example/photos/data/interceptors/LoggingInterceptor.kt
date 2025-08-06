@@ -1,4 +1,4 @@
-package com.example.photos.network.interceptors
+package com.example.photos.data.interceptors
 
 import android.util.Log
 import java.io.IOException
